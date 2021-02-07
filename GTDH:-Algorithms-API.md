@@ -47,6 +47,12 @@ edge.datum:
     description: $this currently used
 ```
 
+#### Return Value
+
+```typescript
+{matched: number}
+```
+
 ### Maximum Weighted Matching in Bipartite Graph
 
 file: `./WeightedBipartiteMatching.ts`
@@ -86,6 +92,12 @@ edge.datum:
     description: $this satisfied l[x] + l[y] == w[x][y]
 ```
 
+#### Return Value
+
+```typescript
+{weight: number}
+```
+
 ### Maximum Matching in General Graph
 
 file: `./Matching.ts`
@@ -122,6 +134,12 @@ edge.datum:
     description: $this to be used after flipping
   matched: boolean
     description: $this currently used
+```
+
+#### Return Value
+
+```typescript
+{matched: number}
 ```
 
 ## Network Flow
@@ -169,6 +187,12 @@ edge.datum:
       - -1: opposite direction of $this
 ```
 
+#### Return Value
+
+```typescript
+{flow: number}
+```
+
 ---
 
 file: `./EdmondsKarp.ts`
@@ -208,6 +232,12 @@ edge.datum:
       - 0: $this not in augumenting path
       - 1: same direction of $this
       - -1: opposite direction of $this
+```
+
+#### Return Value
+
+```typescript
+{flow: number}
 ```
 
 ---
@@ -259,6 +289,12 @@ edge.datum:
       - 0: none direction of $this
       - 1: same direction of $this
       - -1: opposite direction of $this
+```
+
+#### Return Value
+
+```typescript
+{flow: number}
 ```
 
 ### Minimum-Cost Network Flow
@@ -315,6 +351,12 @@ edge.datum:
       - 1: $this on SSSP Graph
 ```
 
+#### Return Value
+
+```typescript
+{flow: number, cost: number}
+```
+
 ---
 
 file: `./ZkwMCF.ts`
@@ -367,4 +409,10 @@ edge.datum:
     enum:
       - 0: $this not on SSSP Graph
       - 1: $this on SSSP Graph
+```
+
+#### Return Value
+
+```typescript
+{flow: number, cost: number}
 ```
