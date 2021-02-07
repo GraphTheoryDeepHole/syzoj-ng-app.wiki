@@ -274,7 +274,7 @@ class: `MinCostFlow`
 ```typescript
 graph: Graph, // weighted, directed, no self loop
 Spos: number, // id of source node
-Tpos: number  // id of target node
+Tpos: number, // id of target node
 limit: number = Infinity // limitation of total flow, defalut: infinity
 ```
 
@@ -328,7 +328,7 @@ class: `ZkwMCF`
 ```typescript
 graph: Graph, // weighted, directed, no self loop
 Spos: number, // id of source node
-Tpos: number  // id of target node
+Tpos: number, // id of target node
 limit: number = Infinity // limitation of total flow, defalut: infinity
 ```
 
