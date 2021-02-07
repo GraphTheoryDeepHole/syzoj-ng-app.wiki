@@ -35,11 +35,11 @@ node.datum:
     default: -1
     description: $id of node currently matched with $this
   tag: number
-  	defalut: 0
-  	enum:
-  	  - 0: unchecked
-  	  - 1: matched
-  	  - 2: checked but unmatched
+    defalut: 0
+    enum:
+      - 0: unchecked
+      - 1: matched
+      - 2: checked but unmatched
 edge.datum:
   marked: boolean
     description: $this to be used after flipping
@@ -75,7 +75,7 @@ node.datum:
   in: boolean
     description: $this in set S(left node) or T(right node)
   l: number
-  	description: bound of $this, l[x] + l[y] >= w[x][y]
+    description: bound of $this, l[x] + l[y] >= w[x][y]
 edge.datum:
   weight: number
   marked: boolean
@@ -83,7 +83,7 @@ edge.datum:
   matched: boolean
     description: $this currently used
   valid: boolean
-  	description: $this satisfied l[x] + l[y] == w[x][y]
+    description: $this satisfied l[x] + l[y] == w[x][y]
 ```
 
 ### Maximum Matching in General Graph
@@ -368,4 +368,3 @@ edge.datum:
       - 0: $this not on SSSP Graph
       - 1: $this on SSSP Graph
 ```
-
